@@ -1,0 +1,147 @@
+.box img{
+    width: 350px;
+    height: 260px;
+}
+.box{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color:antiquewhite;
+    width: 100%;
+    height: 97vh;
+}
+.box1{
+    background-color: white;
+    border-radius:20px;
+    width: 350px;
+    height: 550px;
+    margin: 30px;
+    box-shadow: 3px 4px 40px grey;
+    overflow: hidden;
+    margin-left: 12%;
+}
+.box2{
+    background-color: white;
+    border-radius:20px;
+    height: 550px;
+    width: 350px;
+    margin: 30px;
+    box-shadow: 3px 4px 40px grey;
+    overflow: hidden;
+}
+
+.box3{
+    background-color: white;
+    border-radius:20px;
+    width: 350px;
+    height: 550px;
+    margin: 30px;
+    box-shadow: 3px 4px 40px grey;
+    overflow: hidden;
+    margin-right: 12%;
+}
+.box1 button{
+    background-color: rgb(148, 148, 43);
+    border-radius:10px;
+    padding: 7px;
+    width: 120px;
+    color: white;
+    margin: 20px;
+    border: none;
+}
+.box2 button{
+    background-color: green;
+    border-radius:10px;
+    padding: 7px;
+    width: 120px;
+    color: white;
+    margin: 20px;
+    border: none;
+}
+.box3 button{
+    background-color: rgb(100, 19, 77);
+    border-radius:10px;
+    padding: 7px;
+    width: 120px;
+    color: white;
+    margin: 20px;
+    border: none;
+}
+.box1 h2{
+    font-size: 22px;
+    margin-left:20px;
+    margin-top: 5px;
+}
+.box1 p{
+    font-size: 17px;
+    margin: 20px;
+}
+
+.box2 h2{
+    font-size: 22px;
+    margin-left:20px;
+    margin-top: 5px;
+}
+.box2 p{
+    font-size: 17px;
+    margin: 20px;
+}
+
+.box3 h2{
+    font-size: 22px;
+    margin-left:20px;
+    margin-top: 5px;
+}
+.box3 p{
+    font-size: 17px;
+    margin: 20px;
+}
+.photo img{
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    margin: 10px;
+}
+.photo {
+    display: flex;
+}
+.photoinfo p{
+    margin: 1px;
+    margin-top: -20px;
+}
+.box1:hover{
+    transform: translateY(-15px);
+    cursor: pointer;
+}
+.box2:hover{
+    transform: translateY(-15px);
+    transition: 0.3s;
+    cursor: pointer;
+}
+.box3:hover{
+    transform: translateY(-15px);
+    transition: 0.3s;
+    cursor: pointer;
+}
+@media(max-width:500px){
+    .box{
+        flex-direction: column;
+        height: 100%;
+        align-items: center;
+    }
+    .box1{
+        width: 65%;
+        height: 20%;
+        margin: 20px 0px;
+    }
+    .box2{
+        width: 65%;
+        height: 20%;
+        margin: 20px 0px;
+    }
+    .box3{
+        width: 65%;
+        height: 20%;
+        margin: 20px 0px;
+    }
+}
