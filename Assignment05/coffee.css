@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Yanone+Kaffeesatz:wght@200..700&display=swap');
+.navbar{
+    background-color:rgb(189, 85, 10);
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    align-items: center;
+}
+.search{
+    display: flex;
+    margin-right: 40px;
+    align-items: center;
+}
+.link{
+    margin-left: 300px;
+}
+.link a {
+    margin: 20px;
+    text-decoration: none;
+    color: white;
+}
+.box input{
+    padding: 10px;
+    outline: none;
+    border-radius: 10px;
+    border: none;
+}
+.btn button{
+    background-color: rgb(237, 111, 111);
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    margin-left: 15px;
+}
+.link a:hover{
+    border-bottom: 2px solid white;
+}
+*{
+    padding: 0px;
+    margin: 0px;
+}
+.hero h1{
+    font-size: 200px;
+    font-family: "Yanone Kaffeesatz", sans-serif;
+}
+.hero h2{
+    font-size: 50px;
+    font-family: "Yanone Kaffeesatz", sans-serif;
+}
+.hero{
+    padding: 80px;
+   background:url('./coffee01.png');
+   background-repeat: no-repeat;
+   background-size: cover;
+   height: 65vh;
+}
+.hero h1,h2,p,button{
+    margin: 10px;
+    color: white;
+}
+.hero button{
+    background-color: rgb(189, 85, 10);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 0.6rem;
+}
+.card1 img{
+    width: 300px;
+}
+.card{
+    display: flex;
+    justify-content: space-evenly;
+    margin: 50px 0px;
+}
+.card1{
+    background-color: rgb(189, 120, 71);
+    text-align: center;
+    box-shadow: 3px 4px 10px black;
+   
+}
+.box i{
+    color:black;
+    font-size: 20px;
+}
+.box{
+    background-color:white;
+    display: flex;
+    align-items: center;
+    border-radius: 10px;
+}
+.box i{
+    margin-right: 10px;
+    color: rgb(236, 110, 20);
+}
+.menu i{
+    color: white;
+}
+.menu input,label{
+    display: none;
+}
+@media(max-width:800px){
+    
+   
+    .card{
+        flex-direction: column;
+        align-items: center;
+    }
+    .card1{
+        width:fit-content;
+        margin-top: 20px;
+    }
+    .hero h1{
+        font-size: 100px;
+    }
+    .hero h2{
+        font-size: 20px;
+    }
+    .hero p{
+        font-size: 10px;
+    }
+    .card1 h1{
+        font-size: 20px;
+    }
+    .hero botton{
+        font-size: 10px;
+    }
+    .link a{
+        display: none;
+    }
+    .box{
+        display: none;
+    }
+    .menu label{
+        display: block;
+    }
+    .menu input:checked ~ .link a{
+        display: block;
+    }
+    .link{
+      margin-left: 10px;
+        
+    }
+}
